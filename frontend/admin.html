@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alpha Beauty | Admin Portal</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Noto+Serif:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+<body class="admin-body">
+
+  <!-- LOGIN VIEW -->
+  <div id="loginView" class="admin-auth-container">
+    <div class="auth-box">
+      <div class="text-center mb-5">
+        <h2 class="display-lg">Admin Login</h2>
+        <p class="body-text">Authenticate to access salon bookings.</p>
+      </div>
+      <form id="adminLoginForm">
+        <div class="input-group">
+          <input type="email" id="adminEmail" placeholder="Email Address" required>
+        </div>
+        <div class="input-group">
+          <input type="password" id="adminPassword" placeholder="Password" required>
+        </div>
+        <button type="submit" class="btn btn-primary full-width" id="loginBtn">Authenticate</button>
+        <div id="loginFeedback" class="form-feedback"></div>
+      </form>
+      <div class="text-center mt-5">
+        <a href="index.html" class="btn-tertiary">Return to Mainsite</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- DASHBOARD VIEW -->
+  <div id="dashboardView" class="admin-dashboard-container" style="display: none;">
+    
+    <!-- Admin Navbar -->
+    <nav class="admin-nav">
+      <div class="container nav-container" style="padding: 1rem 0;">
+        <a href="#" class="brand-logo">
+          <span class="brand-alpha">Alpha</span> <span class="brand-beauty">Admin Hub</span>
+        </a>
+        <button class="btn btn-secondary" id="logoutBtn">Logout</button>
+      </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container admin-main">
+      <div class="admin-header">
+        <h1 class="title-lg" id="dashboardTitle">Reservation Intel</h1>
+        <div class="header-actions">
+          <button class="btn btn-tertiary" id="toggleSettingsBtn">Security Settings</button>
+          <button class="btn btn-primary" id="refreshBtn">Refresh Data</button>
+        </div>
+      </div>
+
+      <!-- Settings Section (Initially Hidden) -->
+      <div id="settingsSection" class="table-card mb-10" style="display: none; padding: 3rem;">
+        <h3 class="title-lg mb-5">Update Profile</h3>
+        <form id="settingsForm">
+          <div class="input-row">
+            <div class="input-group">
+              <input type="text" id="updateName" placeholder="Full Name">
+            </div>
+            <div class="input-group">
+              <input type="email" id="updateEmail" placeholder="New Email (Admin ID)">
+            </div>
+          </div>
+          <div class="input-row">
+            <div class="input-group">
+              <input type="password" id="updatePassword" placeholder="New Password (leave blank to keep current)">
+            </div>
+            <div class="input-group">
+              <input type="tel" id="updatePhone" placeholder="Contact Number">
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary" id="saveSettingsBtn">Save Changes</button>
+          <div id="settingsFeedback" class="form-feedback"></div>
+        </form>
+      </div>
+
+      <div id="appointmentsSection">
+        <div class="table-card">
+          <div class="table-responsive">
+            <table class="admin-table">
+              <thead>
+                <tr>
+                  <th>Date / Time</th>
+                  <th>Client</th>
+                  <th>Contact</th>
+                  <th>Service Details</th>
+                  <th>Status</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="appointmentsList">
+                <!-- Dynamically populated rows -->
+                <tr>
+                  <td colspan="6" class="text-center" style="padding: 3rem;">Loading intelligence...</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="js/admin.js"></script>
+</body>
+</html>

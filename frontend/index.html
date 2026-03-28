@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Alpha Beauty Unisex Salon - Premium hair, skin, nails, and bridal services in Davanagere. Book your ritual today.">
+  <title>Alpha Beauty Unisex Salon | Premium Beauty & Spa Rituals</title>
+  
+  <!-- Google Fonts: Noto Serif (Display/Headlines) and Manrope (Body/Labels) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Noto+Serif:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Sticky Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#" class="brand-logo" data-magnetic>
+        <span class="brand-alpha">Alpha</span> <span class="brand-beauty">Beauty</span>
+      </a>
+      <div class="nav-links">
+        <a href="#about" class="nav-item">Our Story</a>
+        <a href="#services" class="nav-item">Rituals</a>
+        <a href="#gallery" class="nav-item">Atelier</a>
+        <a href="#testimonials" class="nav-item">Testimonials</a>
+        <a href="#contact" class="nav-item">Contact</a>
+      </div>
+      <a href="#booking" class="btn btn-secondary nav-btn" data-magnetic>Reserve</a>
+      
+      <!-- Mobile Menu Toggle -->
+      <button class="menu-toggle" aria-label="Toggle menu" id="menuToggle">
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu Dropdown -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about" class="nav-item mobile-item">Our Story</a>
+    <a href="#services" class="nav-item mobile-item">Rituals</a>
+    <a href="#gallery" class="nav-item mobile-item">Atelier</a>
+    <a href="#testimonials" class="nav-item mobile-item">Testimonials</a>
+    <a href="#contact" class="nav-item mobile-item">Contact</a>
+    <a href="#booking" class="btn btn-primary mobile-item">Reserve Your Ritual</a>
+  </div>
+
+  <!-- Hero Section -->
+  <header class="hero cinematic-hero" style="background-image: url('https://images.unsplash.com/photo-1560066984-138dadb4c099?auto=format&fit=crop&w=1920&q=80'); background-size: cover; background-position: center; background-attachment: fixed;">
+    <!-- Cinematic light sweep overlay -->
+    <div class="hero-light-sweep"></div>
+    <!-- Dark/Warm premium overlay for text readability -->
+    <div class="hero-overlay"></div>
+    
+    <!-- Ambient glowing orbs -->
+    <div class="ambient-orb orb-1"></div>
+    <div class="ambient-orb orb-2"></div>
+    
+    <div class="container hero-container" style="position: relative; z-index: 2;">
+      <div class="hero-content">
+        <h1 class="hero-title cinematic-title" id="heroTitle" style="color: #ffffff;">
+          <span class="cinematic-line">Elevate Your</span><br>
+          <span class="cinematic-line"><em style="color: #d4af37;">Everyday Aura</em></span>
+        </h1>
+        <p class="hero-tagline cinematic-tagline" style="color: rgba(255,255,255,0.9);">A curated sanctuary for hair, skin, and beauty in Davanagere.<br>Discover the Ethereal Atelier.</p>
+        <div class="hero-actions cinematic-actions">
+          <a href="#booking" class="btn btn-primary" data-magnetic>Reserve Your Ritual</a>
+          <a href="#services" class="btn btn-tertiary">Explore Services</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- About Section -->
+  <section id="about" class="about section">
+    <div class="container about-container">
+      <div class="about-text scroll-reveal">
+        <h2 class="section-title">The Ethereal Atelier</h2>
+        <p class="body-text">Alpha Beauty Unisex Salon is a digital space that feels like a private, sun-drenched sanctuary. We reject the rigid norms of template beauty, offering bespoke treatments tailored to your unique canvas.</p>
+        <p class="body-text">Located in the heart of Davanagere, our master artisans blend modern techniques with timeless elegance to unveil your most authentic self.</p>
+      </div>
+      <div class="about-image-wrapper scroll-reveal">
+        <div class="image-placeholder portrait">
+          <img src="https://images.unsplash.com/photo-1595475207225-428b62bda831?auto=format&fit=crop&w=800&q=80" alt="Salon Ambiance" style="width: 100%; height: 100%; object-fit: cover; position: absolute; top: 0; left: 0;" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="services section secondary-bg">
+    <div class="container">
+      <div class="section-heading text-center scroll-reveal">
+        <h2 class="section-title">Bespoke Rituals</h2>
+        <p class="section-subtitle">Curated experiences across diverse disciplines.</p>
+      </div>
+      
+      <div class="services-grid" id="servicesGrid">
+        <!-- Dynamic content or static fallback -->
+        <div class="service-card scroll-reveal">
+          <div class="service-icon">✂️</div>
+          <h3 class="service-title">Hair Design</h3>
+          <ul class="service-list">
+            <li>Haircut &amp; Styling</li>
+            <li>Balayage &amp; Color</li>
+            <li>Extensions &amp; Braids</li>
+          </ul>
+        </div>
+        <div class="service-card scroll-reveal" style="transition-delay: 0.1s">
+          <div class="service-icon">✨</div>
+          <h3 class="service-title">Skin &amp; Esthetics</h3>
+          <ul class="service-list">
+            <li>Signature Facials</li>
+            <li>Acne Treatments</li>
+            <li>Tanning &amp; Glow</li>
+          </ul>
+        </div>
+        <div class="service-card scroll-reveal" style="transition-delay: 0.2s">
+          <div class="service-icon">💅</div>
+          <h3 class="service-title">Nail Couture</h3>
+          <ul class="service-list">
+            <li>Manicures &amp; Pedicures</li>
+            <li>Acrylic Extensions</li>
+            <li>Nail Artistry</li>
+          </ul>
+        </div>
+        <div class="service-card scroll-reveal" style="transition-delay: 0.3s">
+          <div class="service-icon">💄</div>
+          <h3 class="service-title">Beauty &amp; Makeup</h3>
+          <ul class="service-list">
+            <li>Eyebrow Threading</li>
+            <li>Special Occasion Makeup</li>
+            <li>Lash Enhancements</li>
+          </ul>
+        </div>
+        <div class="service-card scroll-reveal" style="transition-delay: 0.4s">
+          <div class="service-icon">🕊️</div>
+          <h3 class="service-title">Hair Removal</h3>
+          <ul class="service-list">
+            <li>Body Waxing</li>
+            <li>Laser Hair Removal</li>
+            <li>Precision Shaving</li>
+          </ul>
+        </div>
+        <div class="service-card scroll-reveal" style="transition-delay: 0.5s">
+          <div class="service-icon">🌿</div>
+          <h3 class="service-title">Relaxation</h3>
+          <ul class="service-list">
+            <li>Therapeutic Massage</li>
+            <li>Holistic Spa Services</li>
+          </ul>
+        </div>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Wedding section as a standalone aesthetic break -->
+  <section class="wedding-ritual section scroll-reveal" style="background-image: linear-gradient(rgba(27,29,14,0.7), rgba(27,29,14,0.8)), url('https://images.unsplash.com/photo-1541250848049-b4f71413cc30?auto=format&fit=crop&w=1920&q=80'); background-size: cover; background-position: center; background-attachment: fixed; color: #fff;">
+    <div class="container text-center">
+      <div class="wedding-content">
+        <h2 class="section-title" style="color: #d4af37;">Bridal &amp; Groom Rituals</h2>
+        <p class="body-text mb-10" style="color: rgba(255,255,255,0.9); margin-left: auto; margin-right: auto;">
+          Your special day deserves a masterpiece. Discover our comprehensive wedding packages tailored for brides and grooms. 
+          From cinematic makeup to precision grooming, we ensure your presence is unforgettable.
+        </p>
+        <a href="#contact" class="btn btn-primary">Find Your Eternal Look</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section id="gallery" class="gallery section">
+    <div class="container">
+      <div class="section-heading scroll-reveal">
+        <h2 class="section-title">Visual Poetry</h2>
+      </div>
+      <div class="gallery-carousel scroll-reveal">
+        <div class="image-placeholder tall">
+          <img src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?auto=format&fit=crop&w=600&q=80" alt="Women's Hair Transformation" style="width: 100%; height: 100%; object-fit: cover; position: absolute; top: 0; left: 0;" loading="lazy">
+        </div>
+        <div class="image-placeholder wide">
+          <img src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?auto=format&fit=crop&w=1000&q=80" alt="Men's Barbering & Grooming" style="width: 100%; height: 100%; object-fit: cover; position: absolute; top: 0; left: 0;" loading="lazy">
+        </div>
+        <div class="image-placeholder tall">
+          <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=600&q=80" alt="Unisex Spa Sanctuary" style="width: 100%; height: 100%; object-fit: cover; position: absolute; top: 0; left: 0;" loading="lazy">
+        </div>
+        <div class="image-placeholder square">
+          <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=600&q=80" alt="Precision Styling" style="width: 100%; height: 100%; object-fit: cover; position: absolute; top: 0; left: 0;" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="testimonials" class="testimonials section secondary-bg">
+    <div class="container text-center">
+      <h2 class="section-title scroll-reveal">Words of Adoration</h2>
+      <div class="testimonial-grid mt-10">
+        <div class="testimonial-card scroll-reveal">
+          <p class="testimonial-text">"An absolute ethereal experience. The attention to detail and ambiance is unmatched in Davanagere."</p>
+          <p class="testimonial-author">— Priya S.</p>
+        </div>
+        <div class="testimonial-card scroll-reveal" style="transition-delay: 0.2s">
+          <p class="testimonial-text">"Their bridal team made my wedding day perfect. Highly recommend their bespoke packages."</p>
+          <p class="testimonial-author">— Ananya R.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking & Contact Section -->
+  <section class="booking-contact-wrap section" id="booking">
+    <div class="container split-container">
+      
+      <!-- Booking Form -->
+      <div class="booking-form-wrapper scroll-reveal">
+        <h3 class="title-lg mb-5">Reserve Your Ritual</h3>
+        <p class="body-text mb-10">Select your preferred time. Our artisans await.</p>
+        <form id="bookingForm" class="booking-form">
+          <div class="input-group">
+            <input type="text" id="clientName" name="clientName" required placeholder="Full Name">
+          </div>
+          <div class="input-group">
+            <input type="tel" id="clientPhone" name="clientPhone" required placeholder="Phone Number">
+          </div>
+          <div class="input-group">
+            <select id="service" name="service" required>
+              <option value="" disabled selected>Select a Service</option>
+              <option value="Haircut">Haircut</option>
+              <option value="Styling">Styling</option>
+              <option value="Spa">Spa &amp; Massage</option>
+              <option value="Facial">Facial</option>
+              <option value="Bridal">Bridal Package</option>
+              <option value="Other">Other</option>
+            </select>
+          </div>
+          <div class="input-row">
+            <div class="input-group">
+              <input type="text" placeholder="Select Date" onfocus="(this.type='date')" onblur="(this.value==''?this.type='text':this.type='date')" id="date" name="date" required>
+            </div>
+            <div class="input-group">
+              <input type="text" placeholder="Select Time" onfocus="(this.type='time')" onblur="(this.value==''?this.type='text':this.type='time')" id="time" name="time" required>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary full-width" id="submitBookingBtn">Book Appointment</button>
+          <div id="bookingMessage" class="form-feedback"></div>
+        </form>
+      </div>
+
+      <!-- Contact Info & Map -->
+      <div class="contact-info scroll-reveal" id="contact">
+        <h3 class="title-lg mb-5">Visit Our Atelier</h3>
+        <div class="contact-card">
+          <p class="label-md">Address</p>
+          <p class="body-text">3rd, CWX6+GG8, Mamas Joint Road,<br>Main, 3rd Cross Road, MCC B Block,<br>Anjaneya Badavane, Kuvempu Nagar,<br>Davanagere, Karnataka 577004</p>
+        </div>
+        <div class="contact-card mt-5">
+          <p class="label-md">Phone</p>
+          <p class="body-text"><a href="tel:08192225588" class="contact-link">08192225588</a></p>
+        </div>
+        <div class="contact-card mt-5">
+          <p class="label-md">Hours</p>
+          <p class="body-text">Mon - Sun: 9:00 AM – 8:00 PM</p>
+        </div>
+        
+        <div class="map-wrapper mt-10">
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3862.06216443423!2d75.9174542751048!3d14.47190038618683!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bba250b868ef601%3A0xc3f587d55fbc40d!2sMCC%20B%20Bock%2C%20Kuvempu%20Nagar%2C%20Davanagere%2C%20Karnataka%20577004!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" 
+            width="100%" 
+            height="200" 
+            style="border:0; border-radius: 0.75rem;" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <h2 class="display-lg">Alpha Beauty</h2>
+        <p class="body-text">Elevating beauty in Davanagere.</p>
+      </div>
+      <div class="footer-links">
+        <p class="label-md">Explore</p>
+        <a href="#about">Our Story</a>
+        <a href="#services">Rituals</a>
+        <a href="#gallery">Atelier</a>
+      </div>
+      <div class="footer-social">
+        <p class="label-md">Connect</p>
+        <a href="#">Instagram</a>
+        <a href="#">Facebook</a>
+        <a href="#">WhatsApp</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Alpha Beauty Unisex Salon. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/918192225588" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/>
+    </svg>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
